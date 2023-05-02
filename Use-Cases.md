@@ -1,4 +1,4 @@
-Use Cases for ResearchRatings.com
+# Use Cases for ResearchRatings.com
 
 1. Research program comparison: Users can compare different research programs in their field of study based on key metrics such as program length, funding opportunities, and location.
 
